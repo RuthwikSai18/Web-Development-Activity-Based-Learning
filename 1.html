@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <title>PERSONAL PORTFOLIO</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f1f5f9;
+            color: #1e293b;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #0f172a;
+            color: white;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        header h2 {
+            color: #38bdf8;
+        }
+
+        .intro {
+            min-height: 420px;
+            padding: 80px 8%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+
+        }
+
+        .intro h1 {
+            font-size: 40px;
+            margin-bottom: 10px;
+        }
+
+        .intro h1 span {
+            color: #0284c7;
+        }
+
+        .intro h3 {
+            color: #075985;
+            margin-bottom: 15px;
+        }
+
+        .intro p {
+            max-width: 600px;
+            font-size: 18px;
+        }
+
+        .education {
+            padding: 40px 8%;
+        }
+
+        .education h2 {
+            text-align: center;
+            margin-bottom: 25px;
+            color: #0f172a;
+        }
+
+        .cards {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px #0000000d;
+            border: 1px solid #e2e8f0;
+            flex: 1 1 250px;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: #38bdf8;
+            box-shadow: 0 8px 20px #00000015;
+        }
+
+        .card h3 {
+            color: #0284c7;
+            margin-bottom: 10px;
+        }
+
+        footer {
+            background: #0f172a;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h2>My Portfolio</h2>
+    </header>
+
+    <section class="intro">
+        <h1>Hello, I'm <span>Ruthwik Sai</span></h1>
+        <h3>B.Tech Cybersecurity Student</h3>
+
+        <p>
+            Welcome to my personal portfolio website.
+            I am passionate about cybersecurity, programming,
+            web development, and emerging technologies.
+        </p>
+    </section>
+
+    <section class="education">
+        <h2>Educational Qualifications</h2>
+
+        <div class="cards">
+            <div class="card">
+                <h3>B.Tech </h3>
+                <p>
+                    Currently pursuing B.Tech in Cybersecurity
+                    from NRI University.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>High School</h3>
+                <p>Completed high school education from NVN.</p>
+            </div>
+
+            <div class="card">
+                <h3>Intermediate</h3>
+                <p>Completed intermediate education from SARADA.</p>
+            </div>
+        </div>
+    </section>
+    <section class="education">
+        <h2>TECHNICAL SKILLS</h2>
+
+        <div class="cards">
+            <div class="card">
+                <h3>Programming Languages</h3>
+                <p>
+                    Proficient in Python, Java, C++, and JavaScript.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Web Development</h3>
+                <p>
+                    Experience with HTML, CSS, and JavaScript for web development.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Cybersecurity</h3>
+                <p>Experience with cybersecurity principles and practices.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Ruthwik Sai. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
